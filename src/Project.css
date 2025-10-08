@@ -1,0 +1,57 @@
+.project-card {
+  width: 100%;
+  max-width: 360px;
+  border-radius: 20px !important; /* Force override Bootstrap */
+  overflow: hidden;               /* Ensure corners clip child elements */
+  border: 2px solid #b22222;       /* Red border around main card */
+  transition: transform 0.3s ease;
+  background: #fff;
+}
+
+.projects-section .row {
+  row-gap: 40px; /* ⬆️ Increase vertical gap between rows */
+}
+
+.project-card:hover {
+  transform: scale(1.03);
+}
+
+.project-image-wrapper {
+  width: 100%;
+  height: 180px;
+}
+
+.project-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: none; /* Let card radius handle the corners */
+}
+
+.project-title {
+  font-size: 1.5rem;
+  color: #b22222;
+}
+
+.project-links {
+  display: flex;                /* Align links in one line */
+  justify-content: center;
+  gap: 50px;                     /* Space between links */
+  font-size: 0.95rem;
+  margin-top: 10px;
+}
+
+.project-link {
+  color: #b22222;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 4px 12px;             /* Padding for button look */
+  border-radius: 6px;            /* Rounded corners for hover background */
+  transition: all 0.3s ease;     /* Smooth hover effect */
+}
+
+.project-link:hover {
+  color: #fff;                   /* White text on hover */
+  background-color: #b22222;     /* Red background on hover */
+  text-decoration: none;         /* Remove underline on hover */
+}
